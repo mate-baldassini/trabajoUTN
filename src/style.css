@@ -181,7 +181,7 @@ font-size: small;
 .mensajes-contenido{
 border-top: 1px solid var(--grey-200);
 font-size: medium;
-height: 78vh;
+height: 70vh;
 padding: 20px;
 background-color: rgb(255, 255, 255);
 }
