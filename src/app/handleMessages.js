@@ -1,4 +1,4 @@
-const $listMessages = document.querySelector(".messages")
+const $listMessages = document.querySelector(".mensajes")
 const $message = document.getElementById("message")
 const $formMessage = document.getElementById("formMessage")
 
